@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Download publicly accessible Facebook videos easily and quickly.">
-    <title>Facebook Video Downloader</title>
+    <title>FB SAVER - Facebook Video Downloader</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
 <body>
@@ -12,14 +12,22 @@
 <header class="header">
     <div class="nav">
         <a href="/" class="logo">
-            <span class="logo-icon">f</span>
-            <span>FB Downloader</span>
+            <span class="logo-icon" aria-hidden="true">
+                <svg viewBox="0 0 40 40" width="27" height="27" fill="none">
+                    <path d="M20 5V25" stroke="white" stroke-width="3.5" stroke-linecap="round"/>
+                    <path d="M12 18L20 26L28 18" stroke="white" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M8 27V32H32V27" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </span>
+            <span class="logo-name">FB <span>SAVER</span></span>
         </a>
         <button class="menu-toggle" id="menuToggle">☰</button>
         <nav id="navigation">
-            <a href="#home">Home</a>
-            <a href="#about">About Us</a>
-            <a href="#contact">Contact Us</a>
+            <a href="/">Home</a>
+            <a href="/about">About Us</a>
+            <a href="/contact">Contact Us</a>
+            <a href="/terms">Terms of Service</a>
+            <a href="/privacy">Privacy Policy</a>
         </nav>
     </div>
 </header>
@@ -27,7 +35,7 @@
 <main>
     <section class="hero" id="home">
         <div class="hero-content">
-            <span class="tag" id="introTag">FAST · SIMPLE · FREE</span>
+            <span class="tag" id="introTag">DOWNLOAD · SAVE · ENJOY</span>
             <h1 id="introTitle">Facebook Video <span>Downloader</span></h1>
             <p id="introDescription">Download publicly accessible Facebook videos quickly and easily.</p>
 
@@ -83,7 +91,7 @@
             <span class="tag">ABOUT US</span>
             <h2>About Our Website</h2>
             <p>
-                FB Downloader is a simple online tool designed to help users
+                FB SAVER is a simple online tool designed to help users
                 save publicly accessible Facebook videos for personal use
                 when they have the necessary permission.
             </p>
@@ -110,13 +118,13 @@
 </main>
 
 <footer>
-    <div class="footer-links">
-        <a href="#home">Home</a>
-        <a href="#about">About Us</a>
-        <a href="#contact">Contact Us</a>
-        <a href="#disclaimer">Disclaimer</a>
+        <div class="footer-links">
+        <a href="/">Home</a>
+        <a href="/about">About Us</a>
+        <a href="/contact">Contact Us</a>
         <a href="/terms">Terms of Service</a>
         <a href="/privacy">Privacy Policy</a>
+        <a href="/disclaimer">Disclaimer</a>
     </div>
 
     <p id="disclaimer">
@@ -124,7 +132,7 @@
         endorsed by, or sponsored by Meta or Facebook.
         Respect copyright and platform rules.
     </p>
-    <p>© 2026 FB Downloader. All rights reserved.</p>
+    <p>© 2026 FB SAVER. All rights reserved.</p>
 </footer>
 
 <script src="{{ url_for('static', filename='app.js') }}"></script>

@@ -481,3 +481,77 @@ footer p {
         gap: 15px;
     }
 }
+
+/* FB SAVER premium branding */
+.logo {
+    gap: 12px;
+    letter-spacing: 0.5px;
+}
+
+.logo-icon {
+    width: 43px;
+    height: 43px;
+    border-radius: 13px;
+    background: linear-gradient(145deg, #c084fc, #9333ea 55%, #581c87);
+    box-shadow: 0 0 24px rgba(168, 85, 247, 0.45);
+    display: grid;
+    place-items: center;
+}
+
+.logo-name {
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+.logo-name span {
+    color: #c084fc;
+}
+
+.hero .tag {
+    letter-spacing: 2px;
+    color: #d8b4fe;
+}
+
+
+/* FB SAVER header navigation buttons */
+.nav nav {
+    gap: 10px;
+    align-items: center;
+}
+
+.nav nav a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 13px;
+    border: 1px solid rgba(192, 132, 252, 0.22);
+    border-radius: 10px;
+    background: rgba(168, 85, 247, 0.08);
+    color: #e9d5ff;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: 0.25s;
+}
+
+.nav nav a:hover {
+    color: #ffffff;
+    background: rgba(168, 85, 247, 0.22);
+    border-color: #a855f7;
+    box-shadow: 0 0 14px rgba(168, 85, 247, 0.2);
+}
+
+@media (max-width: 650px) {
+    .nav nav {
+        align-items: stretch;
+        gap: 10px;
+    }
+
+    .nav nav a {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 12px 14px;
+    }
+}
